@@ -411,7 +411,7 @@ main section{position:relative}
 <script>
 /* ===== Edit here ===== */
 const CONFIG={
-  cv:"", email:"", github:"https://github.com/Avatar002", linkedin:"",           // add yours; empty ones are hidden
+  cv:"", email:"omaralikg08@gmail.com", github:"https://github.com/Avatar002", linkedin:"https://www.linkedin.com/in/omar-khaled-ali-288327370",           // add yours; empty ones are hidden
 };
 const ART={
  robot:'<svg viewBox="0 0 200 120" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M10 98C50 98 60 40 100 40S150 98 190 62" stroke-dasharray="6 7" opacity=".5"/><rect x="78" y="46" width="44" height="28" rx="7"/><circle cx="86" cy="80" r="6"/><circle cx="114" cy="80" r="6"/><circle cx="92" cy="54" r="2.2" fill="currentColor"/><circle cx="108" cy="54" r="2.2" fill="currentColor"/></svg>',
@@ -715,7 +715,7 @@ function buildCV(){
   const ex=[...document.querySelectorAll('.path div')].map(d=>`<li><b>${esc(d.querySelector('h3').textContent)}.</b> ${esc(d.querySelector('p').textContent)}</li>`).join('');
   cv.innerHTML=`<h1>Omar Khaled Ali</h1><p class="cvrole">Computer Science Student and Systems Developer</p>
   <p class="cvmeta">Egyptian Chinese University, Cairo | Giza, Egypt | ${CONFIG.email?esc(CONFIG.email)+' | ':''}${esc(CONFIG.github.replace('https://',''))}</p>
-  <h2>Profile</h2><p>Passionate Computer Science student with a deep drive for continuous exploration, hands-on experimentation, and mastering emerging technologies. Thriving on building complex code architectures, optimizing low-level systems, and collaborating in team environments to solve real-world technical challenges. Bridging high-performance software engineering with dynamic user experiences.</p>
+  <h2>Profile</h2><p>Fourth-year Computer Science student at Egyptian Chinese University majoring in Artificial Intelligence. Builds machine learning projects end to end in Python and PySpark: data cleaning, model comparison, explanations and Streamlit apps. Looking for an AI, machine learning or data internship.</p>
   <h2>Achievement</h2><p><b>1st Place, University Robotics Competition.</b> Autonomous line follower robot with custom embedded C/C++ firmware, a sensor array and PID motor control.</p>
   <h2>Projects</h2><ul>${PROJECTS.map(x=>`<li><b>${esc(x.n)}</b> (${esc(x.c)}). ${esc(x.d)}</li>`).join('')}</ul>
   <h2>Certifications</h2><ul>${CERTS.map(c=>`<li><b>${esc(c.n)}</b>, ${esc(c.o)}${c.nt?' ('+esc(c.nt)+')':''}</li>`).join('')}</ul>
